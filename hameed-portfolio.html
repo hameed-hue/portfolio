@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hameed Ullah | Languages Lead & Education Specialist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2563EB;       /* Vibrant Blue */
+            --secondary: #1E293B;     /* Dark Slate */
+            --accent: #F59E0B;        /* Amber for highlights */
+            --bg-light: #F8FAFC;
+            --text-dark: #0F172A;
+            --text-light: #64748B;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn-cta {
+            background-color: var(--primary);
+            color: var(--white) !important;
+            padding: 0.5rem 1.2rem;
+            border-radius: 6px;
+        }
+
+        .btn-cta:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* --- Hero Section --- */
+        header {
+            margin-top: 80px;
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 100%);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: #DBEAFE;
+            color: #1E40AF;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        /* --- Current Role: Uplift AI --- */
+        .uplift-section {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 5rem 2rem;
+        }
+
+        .uplift-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .uplift-logo-text {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: block;
+            color: var(--primary); /* Simulate Logo Color */
+        }
+
+        .uplift-content h2 {
+            color: var(--white);
+            margin-bottom: 1rem;
+            font-size: 2.2rem;
+        }
+
+        .uplift-content p {
+            color: #94A3B8;
+            margin-bottom: 1.5rem;
+        }
+
+        .uplift-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .stat-card h4 {
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: #cbd5e1;
+        }
+
+        /* --- About & Skills --- */
+        .about-section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title span {
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .skill-tag {
+            background: var(--white);
+            border: 1px solid #e2e8f0;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 500;
+            color: var(--secondary);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        /* --- Experience Section --- */
+        .experience-section {
+            background: var(--white);
+            padding: 5rem 2rem;
+        }
+
+        .timeline {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            padding-left: 2rem;
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.6rem;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 4px solid var(--white);
+            box-shadow: 0 0 0 1px #e2e8f0;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 0.5rem;
+        }
+
+        .job-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .job-company {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .job-date {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .job-desc {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .job-desc ul {
+            list-style-position: inside;
+            padding-left: 1rem;
+        }
+
+        /* --- Education & Awards --- */
+        .grid-section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+
+        .card h3 {
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 1rem;
+        }
+
+        .award-item, .edu-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .award-item h4, .edu-item h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #cbd5e1;
+        }
+
+        .contact-item:hover {
+            color: var(--white);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .uplift-container { grid-template-columns: 1fr; }
+            .grid-section { grid-template-columns: 1fr; }
+            .nav-links { display: none; } /* Simplified for demo */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Hameed Ullah.</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#uplift">Uplift AI</a>
+                <a href="#experience">Experience</a>
+                <a href="#awards">Awards</a>
+                <a href="#contact" class="btn-cta">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero-content">
+            <span class="hero-tag">Languages Lead @ Uplift AI</span>
+            <h1>Bridging the Digital Divide Through Voice & Education</h1>
+            <p>Education specialist and linguist transforming low-resource languages into the default computing interface for the next billion users.</p>
+            <div style="margin-top: 2rem;">
+                <a href="#contact" class="btn-cta">Get in Touch</a>
+                <a href="#experience" style="margin-left: 1rem; color: var(--text-light); font-weight: 600;">View Portfolio</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="uplift" class="uplift-section">
+        <div class="uplift-container">
+            <div class="uplift-content">
+                <span class="uplift-logo-text">Uplift AI</span>
+                <h2>Accelerating Voice Interfaces for the World</h2>
+                <p>
+                    <strong>Mission:</strong> Voice interfaces in low-resource languages will be the first truly life-changing application of modern AI at scale. 
+                    13% of the global population cannot read; we are giving them access to digital knowledge.
+                </p>
+                <p>
+                    As <strong>Languages Lead</strong>, I manage the development of AI voice tools in Urdu, Balochi, Pashto, and other regional languages. 
+                    Backed by investors like YCombinator, we are ex-engineers from Apple Siri and Amazon Alexa solving data pain for low-resource languages.
+                </p>
+                <a href="https://upliftai.com" target="_blank" style="color: var(--accent); font-weight: 600;">Visit Uplift AI <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="uplift-stats">
+                <div class="stat-card">
+                    <h4>Daily Environments</h4>
+                    <p>Capturing real conversations in tractors, kitchens, public transit, and factories.</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Massive Scale</h4>
+                    <p>Creating datasets without domain skew so base models become better generalists.</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Regional Focus</h4>
+                    <p>Specializing in Urdu, Sindhi, Balochi, Pashto to increase digital equity.</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Backed By</h4>
+                    <p>YCombinator, IVC, RTP and top industry veterans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="section-title">
+            <span>Core Competencies</span>
+            <h2>Expertise at the Intersection of EdTech & Linguistics</h2>
+            <p style="max-width: 700px; margin: 1rem auto; color: var(--text-light); text-align: center;">
+                With an MPhil in Education Leadership from LUMS, I bring over 3 years of specialized experience in multilingual content development, teacher training, and inclusive curriculum design.
+            </p>
+        </div>
+        
+        <div class="skills-grid">
+            <div class="skill-tag">Multilingual Content (Urdu, Sindhi, Balochi, Pashto)</div>
+            <div class="skill-tag">Curriculum Development</div>
+            <div class="skill-tag">Data Collection & Analysis</div>
+            <div class="skill-tag">Training Facilitation</div>
+            <div class="skill-tag">Project Management</div>
+            <div class="skill-tag">Volunteer Management</div>
+            <div class="skill-tag">Inclusive Pedagogy</div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience-section">
+        <div class="section-title">
+            <span>Professional Journey</span>
+            <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Languages Lead</div>
+                        <div class="job-company">Uplift AI</div>
+                    </div>
+                    <div class="job-date">April 2025 - Present</div>
+                </div>
+                <div class="job-desc">
+                    <ul>
+                        <li>Leading development of AI voice tools in regional languages to increase digital equity.</li>
+                        <li>Coordinating cross-functional teams including linguists, engineers, and content developers.</li>
+                        <li>Managing timelines and deliverables to create datasets of unprecedented scale.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Trainer (NOP)</div>
+                        <div class="job-company">LUMS - National Outreach Program</div>
+                    </div>
+                    <div class="job-date">July 2024</div>
+                </div>
+                <div class="job-desc">
+                    <ul>
+                        <li>Delivered 21st-century life skills workshops to 150+ pre-university students.</li>
+                        <li>Collaborated with SOE to co-design a culturally inclusive curriculum.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Trainer & Research Assistant</div>
+                        <div class="job-company">PITE Baluchistan</div>
+                    </div>
+                    <div class="job-date">May 2024 - Aug 2024</div>
+                </div>
+                <div class="job-desc">
+                    <ul>
+                        <li>Conducted in-service teacher training in District Barkhan.</li>
+                        <li>Managed end-to-end training logistics and coordination with remote education offices.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Trainer</div>
+                        <div class="job-company">Chirag Institute</div>
+                    </div>
+                    <div class="job-date">Jan 2024 - May 2025</div>
+                </div>
+                <div class="job-desc">
+                    <ul>
+                        <li>Led teacher training and classroom observation in underserved schools in Punjab and Balochistan.</li>
+                        <li>Developed monitoring frameworks for smooth project execution.</li>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="timeline-item">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Training Lead</div>
+                        <div class="job-company">Afghan Refugee Camp Initiative</div>
+                    </div>
+                    <div class="job-date">Jan 2022 - Dec 2023</div>
+                </div>
+                <div class="job-desc">
+                    <ul>
+                        <li>Trained 30+ volunteer educators on trauma-informed, inclusive pedagogy.</li>
+                        <li>Developed training manuals and multimedia awareness content in local languages.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="grid-section">
+        <div class="card">
+            <h3><i class="fas fa-graduation-cap" style="color:var(--primary); margin-right:10px;"></i> Education</h3>
+            <div class="edu-item">
+                <h4>MPhil Education Leadership & Management</h4>
+                <p>Lahore University of Management Sciences (LUMS)</p>
+                <span style="font-size: 0.9rem; color: var(--text-light);">Sep 2023 - May 2025</span>
+            </div>
+            <div class="edu-item">
+                <h4>Bachelor's in Education</h4>
+                <p>Sukkur IBA University</p>
+                <span style="font-size: 0.9rem; color: var(--text-light);">Feb 2019 - Dec 2022</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3><i class="fas fa-trophy" style="color:var(--accent); margin-right:10px;"></i> Recognition</h3>
+            <div class="award-item">
+                <h4>Shaila and Tahir Andrabi Leadership Award</h4>
+                <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 0.5rem;">LUMS School of Education (2025)</p>
+                <p style="font-size: 0.95rem;">Honored for outstanding leadership and transformative contributions to educational equity. Recognized for founding the <strong>Koh-e-Suleman United Forum (KSUF)</strong>.</p>
+            </div>
+            <div class="award-item">
+                <h4>Director - LUMS FEMSOC Society</h4>
+                <p style="font-size: 0.95rem;">Led the Zest Project focused on early childhood development and social-emotional growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2 style="color: white; margin-bottom: 1rem;">Let's Connect</h2>
+        <p>Interested in collaborating on AI for low-resource languages or educational reform?</p>
+        
+        <div class="contact-info">
+            <a href="mailto:23170027@lums.edu.pk" class="contact-item">
+                <i class="fas fa-envelope"></i> 23170027@lums.edu.pk
+            </a>
+            <a href="tel:+923377214849" class="contact-item">
+                <i class="fas fa-phone"></i> +92 337 7214849
+            </a>
+            <a href="#" class="contact-item">
+                <i class="fab fa-linkedin"></i> linkedin.com/in/hameed-khetran
+            </a>
+            <span class="contact-item">
+                <i class="fas fa-map-marker-alt"></i> Lahore, Pakistan
+            </span>
+        </div>
+        
+        <div style="margin-top: 3rem; font-size: 0.8rem; color: #64748B;">
+            &copy; 2025 Hameed Ullah. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
